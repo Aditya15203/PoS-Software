@@ -1,0 +1,6 @@
+node_modules/
+dist/
+database/
+.env
+*.log
+server/generateKey.js
